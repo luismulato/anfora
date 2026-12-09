@@ -47,7 +47,11 @@ Su relación secreta con Ramesh "Sunny" Balwani, director de operaciones (COO) q
 
 ### 6. Fusión total entre ego y empresa
 
-Holmes dejó Stanford a los 19 años y construyó toda su vida adulta alrededor de la imagen de la "genia que iba a cambiar el mundo". Ya no había distancia entre quién era ella y lo que era Theranos. Aceptar el fracaso técnico no se sentía como un tropiezo profesional, sino como una aniquilación personal.
+Holmes fundó la empresa a los 19 años, dejó Stanford poco después (en marzo de 2004, ya con 20) y construyó toda su vida adulta alrededor de la imagen de la "genia que iba a cambiar el mundo". Ya no había distancia entre quién era ella y lo que era Theranos. Aceptar el fracaso técnico no se sentía como un tropiezo profesional, sino como una aniquilación personal.
+
+## Lectura sistémica
+
+Hay un mapa de ciclos causales del caso en Uróboros (`mapas/theranos-holmes`, solo dentro de la red privada del Lab): 21 variables y 13 ciclos. El ciclo clave es **cada mentira encarece la verdad**, la escalada del compromiso. El arquetipo central es **desplazar la carga**: el engaño alivia la presión rápido mientras la ciencia, lenta y con techo, pierde. El mapa marca qué está documentado y qué es interpretación: por ejemplo, que al principio Holmes creyera de verdad no está probado.
 
 ## Recursos clave mencionados
 
